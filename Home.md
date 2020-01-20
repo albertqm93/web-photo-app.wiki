@@ -1,8 +1,8 @@
 # Páginas que hay que maquetar
 
 - [ ] Home Page
-  - [ ] #header
-  - [ ] #nav
+  - [x] #header
+  - [x] #nav
   - [ ] #main
   - [ ] #hero
   - [ ] .carrousel
