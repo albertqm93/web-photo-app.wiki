@@ -1,3 +1,29 @@
 # Páginas que hay que maquetar
 
-![Home desktop](https://github.com/SkylabCoders/skylab-partTimeFront-202001/blob/develop/stuff/week2/challenges/web-photo-app/pages/7.desktop_home.png)
+- [ ] Home Page
+  - [ ] #header
+  - [ ] #nav
+  - [ ] #main
+  - [ ] #hero
+  - [ ] .carrousel
+    - [ ] .feature_box
+  - [ ] #prefooter
+  - [ ] #footer
+- [ ] About
+  - [ ] #header
+  - [ ] #nav
+  - [ ] #main
+  - [ ] .title
+  - [ ] .accordion
+  - [ ] .feature_box
+  - [ ] #prefooter
+  - [ ] #footer
+- [ ] Contact
+  - [ ] #header
+  - [ ] #nav
+  - [ ] #main
+  - [ ] .title
+  - [ ] form
+  - [ ] .feature_box
+  - [ ] #prefooter
+  - [ ] #footer
