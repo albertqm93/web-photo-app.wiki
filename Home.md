@@ -4,7 +4,7 @@
   - [x] #header
   - [x] #nav
   - [ ] #main
-  - [ ] #hero
+  - [x] #hero
   - [ ] .carrousel
     - [ ] .feature_box
   - [ ] #prefooter
