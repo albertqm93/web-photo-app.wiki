@@ -7,17 +7,17 @@
   - [x] #hero
   - [ ] .carrousel
     - [ ] .feature_box
-  - [ ] #prefooter
-  - [ ] #footer
+  - [x] #prefooter
+  - [x] #footer
 - [ ] About
-  - [ ] #header
-  - [ ] #nav
+  - [x] #header
+  - [x] #nav
   - [ ] #main
-  - [ ] .title
+  - [x] .title
   - [ ] .accordion
-  - [ ] .feature_box
-  - [ ] #prefooter
-  - [ ] #footer
+  - [x] .feature_box
+  - [x] #prefooter
+  - [x] #footer
 - [ ] Contact
   - [ ] #header
   - [ ] #nav
